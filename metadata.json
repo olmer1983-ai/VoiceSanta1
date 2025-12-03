@@ -1,0 +1,5 @@
+{
+  "name": "Santa's Magic Voice",
+  "description": "Create personalized, magical audio greetings from Santa Claus (Ded Moroz) in Russian for children using Gemini's advanced speech generation.",
+  "requestFramePermissions": []
+}
